@@ -1,5 +1,8 @@
 #!/bin/sh
-# setup_ssh.sh - 設定 SSH key 登入，停用密碼認證
+# 20260225
+# sshInstall.sh - 設定 SSH key 登入，停用密碼認證
+# 請在新機器上執行以下指令
+# curl -fSsL https://raw.githubusercontent.com/ddr5ecc/Deployment/refs/heads/main/sshInstall.sh | /bin/sh
 
 set -e
 
